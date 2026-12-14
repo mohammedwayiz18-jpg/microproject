@@ -1,0 +1,122 @@
+
+/* Global application styling */
+
+.stApp {
+    background-color: #0B1120;
+    color: #F1F5F9;
+}
+
+[data-testid="stHeader"] {
+    background-color: #0B1120;
+}
+
+[data-testid="stSidebar"] {
+    background-color: #111827;
+    border-right: 1px solid #253247;
+}
+
+[data-testid="stSidebar"] p {
+    color: #CBD5E1;
+}
+
+/* Main heading */
+
+.main-title {
+    font-size: 30px;
+    font-weight: 750;
+    color: #F8FAFC;
+    margin-bottom: 4px;
+}
+
+.subtitle {
+    color: #94A3B8;
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+/* KPI cards */
+
+div[data-testid="stMetric"] {
+    background: #151F30;
+    border: 1px solid #26364D;
+    padding: 22px 20px;
+    border-radius: 14px;
+    min-height: 125px;
+}
+
+div[data-testid="stMetricLabel"] {
+    color: #A6B4C8;
+    font-size: 14px;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #F8FAFC;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+/* Section headings */
+
+h1, h2, h3 {
+    color: #F8FAFC !important;
+}
+
+.section-heading {
+    color: #E2E8F0;
+    font-size: 19px;
+    font-weight: 650;
+    margin-top: 18px;
+    margin-bottom: 14px;
+}
+
+/* Buttons */
+
+.stButton > button,
+.stFormSubmitButton > button {
+    background-color: #10B981;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 9px 20px;
+    font-weight: 600;
+}
+
+.stButton > button:hover,
+.stFormSubmitButton > button:hover {
+    background-color: #059669;
+    color: white;
+    border: none;
+}
+
+/* Inputs */
+
+.stTextInput input,
+.stNumberInput input {
+    background-color: #151F30;
+    color: #F8FAFC;
+    border-radius: 8px;
+}
+
+div[data-baseweb="select"] > div {
+    background-color: #151F30;
+    border-color: #334155;
+}
+
+/* Dataframes */
+
+[data-testid="stDataFrame"] {
+    border: 1px solid #26364D;
+    border-radius: 12px;
+}
+
+/* Dividers */
+
+hr {
+    border-color: #26364D;
+}
+
+/* Captions */
+
+.stCaption {
+    color: #94A3B8;
+}
